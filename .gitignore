@@ -1,0 +1,54 @@
+# .gitignore for a .NET / Visual Studio project
+# See https://github.com/github/gitignore/blob/main/VisualStudio.gitignore for reference
+
+# User-specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+**/[Bb]in/
+**/[Oo]bj/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+packages/
+project.lock.json
+project.assets.json
+nuget.exe
+
+# Publish outputs
+publish/
+artifacts/
+
+# ASP.NET
+wwwroot/
+node_modules/
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+*.db
+
+# User secrets
+secrets.json
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
